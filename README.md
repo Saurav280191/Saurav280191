@@ -1,31 +1,40 @@
-## Hi there 👋I'm Saurav Sikarwar!  
-### Game Programmer | Graphics Enthusiast | Passionate Developer
+## Hi, I'm Saurav Sikarwar 👋
 
-- 🔭 I’m currently working on a **Simple Vulkan Renderer** and expanding my **TS_ENGINE**.  
-- 🌱 I’m diving deeper into **graphics optimization techniques**, **real-time rendering**, and **lighting techniques**.  
-- 🎮 I enjoy creating **games** and working on challenging systems like **physics simulations** and **procedural generation**.
-- 💡 Ask me about **graphics programming**, **game engines**, or **optimization techniques**!  
+### Graphics Programmer | C++ · OpenGL · Unreal Engine
 
-### My Work  
-- 🎥 [**My YouTube Channel**](https://www.youtube.com/user/sauravsikarwar) — Follow me for updates on projects like **TS_ENGINE** and game dev tutorials.  
-- 🌐 [**My Website**](https://www.sauravsikarwar.in) — Check out my portfolio and blog.  
-- 📦 [**TS_ENGINE Repo**](https://github.com/Saurav280191/TS_ENGINE) — My personal graphics framework in progress!  
+Graphics programmer in Auckland, NZ, with 7+ years of industry experience, including rendering work at Sony and Prismatic Studios.
 
-### Let's Connect!  
-- 💼 [**LinkedIn**](https://www.linkedin.com/in/sauravsikarwar)
-- 📧 Email me at [sauravsikarwar28@hotmail.com](mailto:sauravsikarwar28@hotmail.com) 
+🔍 **Open to graphics / rendering programmer roles in Auckland.**
 
-<!--
-**Saurav280191/Saurav280191** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🎮 Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[OpenGL SSGI Demo](https://github.com/Saurav280191/OpenGL-SSGI)** · C++, OpenGL, GLSL
+Screen-space global illumination in a deferred renderer, shown on Cornell box and Crytek Sponza scenes.
+▶️ [Video](https://youtu.be/x6MQW1AD2Rc) · 📦 [Windows build (v1.0.0)](https://github.com/Saurav280191/OpenGL-SSGI/releases)
+
+**[TS_ENGINE](https://github.com/Saurav280191/TS_ENGINE_Editor)** · C++, OpenGL
+My custom graphics/game engine for experimenting with rendering techniques and engine systems.
+▶️ [Video](https://www.youtube.com/watch?v=tlzIcmPAw0M)
+
+**Real-Time Graphics Techniques Demo** · C++, OpenGL, GLSL
+Deferred rendering, shadow mapping, cubemap reflections, instanced rendering, and compute shaders for particles and Perlin-noise terrain.
+▶️ [Video](https://www.youtube.com/watch?v=O0-INWN7sTU)
+
+---
+
+### 🔭 Currently working on
+- A Vulkan renderer with PBR and image-based lighting
+
+---
+
+### 🛠️ Skills
+C++ · C · C# · OpenGL · GLSL · Vulkan (learning) · Unreal Engine · Unity · Visual Studio · CMake · Git
+
+---
+
+### 📫 Connect
+- 💼 [LinkedIn](https://www.linkedin.com/in/sauravsikarwar/)
+- 📺 [YouTube](http://www.youtube.com/user/sauravsikarwar)
+- 📧 sauravsikarwar28@hotmail.com
