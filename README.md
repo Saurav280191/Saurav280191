@@ -4,7 +4,7 @@
 
 Graphics programmer in Auckland, NZ, with 7+ years of industry experience, including rendering work at Sony and Prismatic Studios.
 
-🔍 **Open to graphics / rendering programmer roles in Auckland.**
+🔍 **Open to graphics / rendering programmer roles: remote, on-site in New Zealand, or relocation.**
 
 ---
 
